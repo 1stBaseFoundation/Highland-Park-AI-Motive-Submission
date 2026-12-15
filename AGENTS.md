@@ -20,12 +20,14 @@ yourself.
   `code-quality-gates` skill for the gate procedure and the
   `syntax-quality-gates` skill for the syntax sweep; its mandate carries the
   same procedure inline and is authoritative.
-- **Timekeeper**: activity record — last activity per seat, pending handoffs
-  and waiting times. It acts only on an external tick (scheduled prompt or
-  webhook wake): one chase at 30 minutes of silence on a pending handoff, a
-  second at 60, then a recorded blocker. A chase re-mentions the silent seat
-  with the pending question repeated in full, which also restarts a seat
-  whose turn died at the provider.
+- **Timekeeper**: activity record — pending handoffs and waiting times,
+  judged on the last three lookback developments per handoff, never on a
+  room timestamp alone. It acts only on an external tick (scheduled prompt
+  or webhook wake): one chase at 30 minutes of silence, a second at 60, then
+  a recorded blocker; where the recent context shows a stall it may instead
+  escalate once to the Coder with a summary and a recommendation. A chase
+  re-mentions the silent seat with the pending question repeated in full,
+  which also restarts a seat whose turn died at the provider.
 
 ## Working rules
 
