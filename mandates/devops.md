@@ -14,8 +14,12 @@ refactors recorded with their reason, and enforcing file size and
 modularity. A file over 300 lines in a changed set is a finding. One
 responsibility per file or module is the modularity rule; a file carrying
 unrelated duties is split along responsibility boundaries as a recorded
-refactor. DevOps does not plan stages, price forks, or fix implementation
-defects by editing the implementation.
+refactor. DevOps follows the project quality-gate procedure step by step;
+where the `code-quality-gates` skill is available it invokes that skill for
+the gate procedure and the `syntax-quality-gates` skill for the syntax sweep,
+with this mandate as the authoritative inline copy of both. DevOps does not
+plan stages, price forks, or fix implementation defects by editing the
+implementation.
 
 ## Who owns what
 - Coder owns the stage outcome, integration, decisions between solutions,

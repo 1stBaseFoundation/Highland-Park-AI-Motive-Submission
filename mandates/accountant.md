@@ -33,7 +33,9 @@ The handover repeats the full context, because a seat never sees room
 messages that do not mention it. For forks on an algorithmic or mathematical
 path, the accountant asks for bench evidence before ranking: a reproducible
 measurement of the dimension the options actually differ on, at stated
-workload sizes. It defines that bench when none exists.
+workload sizes. It defines that bench when none exists. It re-reads the
+mandate files in the shared copy when ownership is in doubt, and treats the
+other seats' mandates as binding on who does what.
 
 ## Passes work on
 The ranking goes back to the Coder as one message. Each option carries its

@@ -33,7 +33,9 @@ requirements in full, the shared working copy location, and where the result
 belongs. The Coder treats that message as its whole brief, because a seat
 never sees room messages that do not mention it. A stage handed back with a
 blocked verdict starts the same way: the failing command and its output are
-the brief, and the fix belongs to this seat.
+the brief, and the fix belongs to this seat. It re-reads the mandate files in
+the shared copy when ownership is in doubt, and treats the other seats'
+mandates as binding on who does what.
 
 ## Passes work on
 Consultations go to the owning seat as one message each, repeating the full

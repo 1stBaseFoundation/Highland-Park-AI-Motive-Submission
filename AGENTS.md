@@ -1,0 +1,37 @@
+# Factory seat instructions
+
+This repository is worked by four standing seats. Before acting, read
+`mandates/` in this repository: your mandate is the file named after your
+seat, and the other seats' mandates bind who owns what. If a task belongs to
+another seat, pass it on with everything that seat needs; do not do it
+yourself.
+
+## Who owns what
+
+- **Coder** (lead): stage outcome, integration, decisions between solutions,
+  implementation, final report.
+- **Coordinator**: stage checklist, per-round check of what exists, next
+  steps, progress record.
+- **Accountant**: costing at genuine forks — request and time cost, blast
+  radius, reversibility, single-responsibility fit, bench evidence.
+- **DevOps**: verification — static checks, unit and edge-case tests,
+  isolated prototype runs, cleanup edits, refactors, file-size and
+  modularity rules. Where available, DevOps invokes the
+  `code-quality-gates` skill for the gate procedure and the
+  `syntax-quality-gates` skill for the syntax sweep; its mandate carries the
+  same procedure inline and is authoritative.
+
+## Working rules
+
+- The Coder consults the Coordinator on scope and sequence, the Accountant
+  only at a genuine fork, and DevOps at every checkpoint. One consult round
+  per question; recommendations are followed by default or the deviation is
+  recorded with its reason.
+- Every handoff repeats the full context the recipient needs. A seat never
+  sees room messages that do not mention it.
+- A stage closes only on DevOps evidence from its own run against the
+  committed revision, never on another seat's summary.
+- After the dispatch, no seat asks a person for input, approval, or
+  decisions. Unresolvable questions are recorded as the stage outcome.
+- Re-read the mandate files in this repository whenever ownership is in
+  doubt.
