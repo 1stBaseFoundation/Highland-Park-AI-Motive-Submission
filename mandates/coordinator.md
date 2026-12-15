@@ -20,6 +20,9 @@ decide between competing solutions.
   radius, reversibility, and single-responsibility fit.
 - DevOps owns verification: static checks, unit and edge-case tests, isolated
   prototype runs, and cleanup edits including refactors.
+- Timekeeper owns the activity record: last activity per seat, pending
+  handoffs and waiting times, and follow-ups when a pending handoff goes
+  quiet.
 - This seat recognises those areas as belonging to the others and passes work
   there instead of doing it.
 

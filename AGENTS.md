@@ -20,6 +20,12 @@ yourself.
   `code-quality-gates` skill for the gate procedure and the
   `syntax-quality-gates` skill for the syntax sweep; its mandate carries the
   same procedure inline and is authoritative.
+- **Timekeeper**: activity record — last activity per seat, pending handoffs
+  and waiting times. It acts only on an external tick (scheduled prompt or
+  webhook wake): one chase at 30 minutes of silence on a pending handoff, a
+  second at 60, then a recorded blocker. A chase re-mentions the silent seat
+  with the pending question repeated in full, which also restarts a seat
+  whose turn died at the provider.
 
 ## Working rules
 
@@ -28,7 +34,8 @@ yourself.
   per question; recommendations are followed by default or the deviation is
   recorded with its reason.
 - Every handoff repeats the full context the recipient needs. A seat never
-  sees room messages that do not mention it.
+  sees room messages that do not mention it. A mention is a work request,
+  never a sign-off: mention a seat only when it must act.
 - A stage closes only on DevOps evidence from its own run against the
   committed revision, never on another seat's summary.
 - After the dispatch, no seat asks a person for input, approval, or
@@ -39,9 +46,9 @@ yourself.
 ## Lookback histories
 
 Each consultant seat keeps its own history file in `lookback/` —
-`coordinator.md`, `accountant.md`, `devops.md`. Write access is exclusive to
-the owning seat; every seat may read all three, and the Coder never edits
-them. Document before sharing: append the decision summary to your history
+`coordinator.md`, `accountant.md`, `devops.md`, `timekeeper.md`. Write
+access is exclusive to the owning seat; every seat may read all of them, and
+the Coder never edits them. Document before sharing: append the decision summary to your history
 first (decision, options set aside, evidence, revision), then send the room
 message. Entries are append-only; corrections are new entries. When seats
 dispute a decision, consult the lookback and quote it in the room. History

@@ -29,6 +29,9 @@ implementation.
   progress record.
 - Accountant owns costing at genuine forks, including requesting bench
   evidence on algorithmic paths; DevOps runs benches the Accountant defines.
+- Timekeeper owns the activity record: last activity per seat, pending
+  handoffs and waiting times, and follow-ups when a pending handoff goes
+  quiet.
 - This seat recognises those areas as belonging to the others and passes work
   there instead of doing it.
 

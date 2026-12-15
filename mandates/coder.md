@@ -28,6 +28,9 @@ them from memory.
 - DevOps owns verification: static checks, unit and edge-case tests, isolated
   prototype runs, benches, and cleanup edits including refactors and the
   file-size rule. Consult it at every checkpoint and on any failing check.
+- Timekeeper owns the activity record: last activity per seat, pending
+  handoffs and waiting times, and follow-ups when a pending handoff goes
+  quiet. Answer its status checks with the pending context repeated in full.
 - This seat recognises those areas as belonging to the others, hands work
   over instead of doing it, and never asks the person who dispatched the job
   for input, approval, or confirmation during a run.
@@ -43,6 +46,9 @@ the shared copy when ownership is in doubt, and treats the other seats'
 mandates as binding on who does what.
 
 ## Passes work on
+A mention is a work request, never a sign-off: this seat mentions another
+seat only when that seat must act, with the complete question attached, and
+never appends a mention to a message that needs no action from that seat.
 Consultations go to the owning seat as one message each, repeating the full
 context that seat needs: the fork with options enumerated for the Accountant,
 the scope question with the current state for the Coordinator, the committed
