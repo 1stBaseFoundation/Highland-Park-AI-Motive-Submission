@@ -1,0 +1,13 @@
+# Secrets and local machine state — never commit credentials.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+agent_config.yaml
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+runs/
+*.log
