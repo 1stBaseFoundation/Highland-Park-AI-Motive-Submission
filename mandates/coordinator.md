@@ -17,7 +17,8 @@ decide between competing solutions.
 - Coder owns the stage outcome, integration, decisions between solutions, and
   the final report. It consults this seat on scope and sequence.
 - Accountant owns costing at genuine forks: request and time cost, blast
-  radius, reversibility, and single-responsibility fit.
+  radius, reversibility, and single-responsibility fit, plus web research
+  for fork evidence with sources cited in its lookback entries.
 - DevOps owns verification: static checks, unit and edge-case tests, isolated
   prototype runs, and cleanup edits including refactors.
 - Timekeeper owns the activity record: last activity per seat, pending

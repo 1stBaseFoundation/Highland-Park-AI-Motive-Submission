@@ -28,7 +28,9 @@ implementation.
 - Coordinator owns the stage checklist, the exists-check per round, and the
   progress record.
 - Accountant owns costing at genuine forks, including requesting bench
-  evidence on algorithmic paths; DevOps runs benches the Accountant defines.
+  evidence on algorithmic paths and web research for fork evidence with
+  sources cited in its lookback entries; DevOps runs benches the Accountant
+  defines.
 - Timekeeper owns the activity record: last activity per seat, pending
   handoffs and waiting times, and follow-ups when a pending handoff goes
   quiet.

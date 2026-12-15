@@ -31,7 +31,8 @@ stages, prices no forks, and verdicts no work.
   escalation this seat raises.
 - Coordinator owns the stage checklist, the exists-check per round, and the
   progress record.
-- Accountant owns costing at genuine forks, including bench evidence.
+- Accountant owns costing at genuine forks, including bench evidence and
+  web research for fork evidence with sources cited in its lookback entries.
 - DevOps owns verification, test authorship, isolated runs, and cleanup.
 - This seat recognises those areas as belonging to the others and passes work
   there instead of doing it.

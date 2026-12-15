@@ -13,7 +13,11 @@ yourself.
 - **Coordinator**: stage checklist, per-round check of what exists, next
   steps, progress record.
 - **Accountant**: costing at genuine forks — request and time cost, blast
-  radius, reversibility, single-responsibility fit, bench evidence.
+  radius, reversibility, single-responsibility fit, bench evidence, plus web
+  research (Exa MCP, attached to that seat) for fork evidence such as
+  dependency version facts, with sources cited in its lookback entries.
+  Research retries back off silently (30s, 120s, 300s; three at most), then
+  the ranking defers to local sources with lower confidence flagged.
 - **DevOps**: verification — static checks, unit and edge-case tests,
   isolated prototype runs, cleanup edits, refactors, file-size and
   modularity rules. Where available, DevOps invokes the

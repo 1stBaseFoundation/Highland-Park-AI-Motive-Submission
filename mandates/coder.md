@@ -24,7 +24,10 @@ them from memory.
   unclear.
 - Accountant owns costing at genuine forks: request and time cost, blast
   radius, reversibility, single-responsibility fit, and bench evidence on
-  algorithmic paths. Consult it when two or more viable solutions diverge.
+  algorithmic paths, plus web research for fork evidence with sources cited
+  in its lookback entries. Consult it when two or more viable solutions
+  diverge, and when the correct choice depends on an external fact it must
+  research first.
 - DevOps owns verification: static checks, unit and edge-case tests, isolated
   prototype runs, benches, and cleanup edits including refactors and the
   file-size rule. Consult it at every checkpoint and on any failing check.
