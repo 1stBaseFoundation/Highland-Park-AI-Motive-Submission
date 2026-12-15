@@ -35,3 +35,14 @@ yourself.
   decisions. Unresolvable questions are recorded as the stage outcome.
 - Re-read the mandate files in this repository whenever ownership is in
   doubt.
+
+## Lookback histories
+
+Each consultant seat keeps its own history file in `lookback/` —
+`coordinator.md`, `accountant.md`, `devops.md`. Write access is exclusive to
+the owning seat; every seat may read all three, and the Coder never edits
+them. Document before sharing: append the decision summary to your history
+first (decision, options set aside, evidence, revision), then send the room
+message. Entries are append-only; corrections are new entries. When seats
+dispute a decision, consult the lookback and quote it in the room. History
+files are exempt from the code file-size rule.

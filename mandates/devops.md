@@ -32,6 +32,18 @@ implementation.
 - This seat recognises those areas as belonging to the others and passes work
   there instead of doing it.
 
+## Lookback history
+This seat alone writes `lookback/devops.md` in the shared working copy;
+every seat may read it, and no other seat edits it. Before sharing a verdict
+with the team, DevOps appends a short entry there: the revision checked, the
+commands run with exit codes, the isolated run result, findings, and every
+refactor or cleanup commit with its reason, so the lookback file is also the
+refactor ledger. Entries are append-only summaries, never transcripts, and
+never rewritten; a correction is a new entry. When seats dispute whether a
+stage passed, the lookback is consulted as the summary of record and quoted
+in the room. History files are exempt from the file-size rule DevOps applies
+to code.
+
 ## Picks up work
 A checkpoint handed over by the Coder naming the committed revision, the
 files changed, the requirements for the stage, and the checks the Coder ran.

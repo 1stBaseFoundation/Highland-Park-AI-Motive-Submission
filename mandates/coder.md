@@ -11,7 +11,12 @@ advice it receives, writes the implementation, commits it, and sends the
 final report. Advice from the other seats is adopted by default; a decision
 against a recommendation is recorded in the room with its reason. The Coder
 does not close a stage on its own word: a stage closes only on a DevOps pass
-against the committed revision.
+against the committed revision. The lookback files in the shared copy
+(`lookback/coordinator.md`, `lookback/accountant.md`, `lookback/devops.md`)
+are read-only for this seat: each belongs to its owning seat alone, the Coder
+never edits them, and when seats dispute a decision the Coder consults the
+relevant lookback entries and quotes them in the room instead of restating
+them from memory.
 
 ## Who owns what
 - Coordinator owns the stage checklist, the exists-check per round, the next
@@ -60,3 +65,5 @@ stating plainly any stage that could not proceed.
   with the command and its exit code and fixes the cause.
 - The work belongs to another seat. It passes the work on with full context
   instead of doing it.
+- A lookback file needs a correction. It asks the owning seat to append the
+  correction entry; it never edits another seat history file itself.

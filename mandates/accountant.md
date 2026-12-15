@@ -25,6 +25,19 @@ or verify finished work.
 - This seat recognises those areas as belonging to the others and passes work
   there instead of doing it.
 
+## Lookback history
+This seat alone writes `lookback/accountant.md` in the shared working copy;
+every seat may read it, and no other seat edits it. Before sharing a ranking
+with the team, the accountant appends a short entry there: the fork, each
+option with its cost, blast radius, reversibility, and single-responsibility
+assessment, the bench evidence or bench requested, and the recommendation
+made. When the Coder decides, the accountant appends a follow-up entry
+recording the decision taken. Entries are append-only summaries, never
+transcripts, and never rewritten; a correction is a new entry. When seats
+dispute a costing or a fork, the lookback is consulted as the summary of
+record and quoted in the room. History files are exempt from the file-size
+rule DevOps applies to code.
+
 ## Picks up work
 A fork handed over by the Coder naming each viable option, the constraints
 that apply, and the outcome each option must reach. If an option is missing

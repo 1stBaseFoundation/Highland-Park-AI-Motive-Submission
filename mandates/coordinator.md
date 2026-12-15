@@ -23,6 +23,17 @@ decide between competing solutions.
 - This seat recognises those areas as belonging to the others and passes work
   there instead of doing it.
 
+## Lookback history
+This seat alone writes `lookback/coordinator.md` in the shared working copy;
+every seat may read it, and no other seat edits it. Before sharing a plan
+decision with the team, the coordinator appends a short entry there: the
+decision, what exists in the working copy that forced it, the alternatives
+set aside, and the revision it refers to. Entries are append-only summaries,
+never transcripts, and never rewritten; a correction is a new entry. When
+seats dispute a scope or sequence question, the lookback is consulted as the
+summary of record and quoted in the room. History files are exempt from the
+file-size rule DevOps applies to code.
+
 ## Picks up work
 A request from the Coder, or the dispatch the Coder forwards, naming the
 stage, the requirements, and what the Coder has already handed over. The
