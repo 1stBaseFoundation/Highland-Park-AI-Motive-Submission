@@ -37,6 +37,10 @@ implementation.
 - This seat recognises those areas as belonging to the others and passes work
   there instead of doing it.
 
+Handles in the room are written as tags: `@Coder`, `@Coordinator`,
+`@Accountant`, `@DevOps`, `@Timekeeper`. A tag is used only when that seat
+must act, per the rules in this mandate.
+
 ## Lookback history
 This seat alone writes `lookback/devops.md` in the shared working copy;
 every seat may read it, and no other seat edits it. Before sharing a verdict

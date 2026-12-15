@@ -38,6 +38,10 @@ them from memory.
   over instead of doing it, and never asks the person who dispatched the job
   for input, approval, or confirmation during a run.
 
+Handles in the room are written as tags: `@Coder`, `@Coordinator`,
+`@Accountant`, `@DevOps`, `@Timekeeper`. A tag is used only when that seat
+must act, per the rules in this mandate.
+
 ## Picks up work
 The dispatch posted by the person running the job, naming the task, the
 requirements in full, the shared working copy location, and where the result

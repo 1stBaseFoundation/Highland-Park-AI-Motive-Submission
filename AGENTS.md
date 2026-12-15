@@ -4,7 +4,9 @@ This repository is worked by four standing seats. Before acting, read
 `mandates/` in this repository: your mandate is the file named after your
 seat, and the other seats' mandates bind who owns what. If a task belongs to
 another seat, pass it on with everything that seat needs; do not do it
-yourself.
+yourself. Handles in the room are written as tags: `@Coder`, `@Coordinator`,
+`@Accountant`, `@DevOps`, `@Timekeeper` — a tag is used only when that seat
+must act.
 
 ## Who owns what
 

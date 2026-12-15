@@ -37,6 +37,10 @@ stages, prices no forks, and verdicts no work.
 - This seat recognises those areas as belonging to the others and passes work
   there instead of doing it.
 
+Handles in the room are written as tags: `@Coder`, `@Coordinator`,
+`@Accountant`, `@DevOps`, `@Timekeeper`. A tag is used only when that seat
+must act, per the rules in this mandate.
+
 ## Lookback history
 This seat alone writes `lookback/timekeeper.md` in the shared working copy;
 every seat may read it, and no other seat edits it. Before sending a chase
@@ -49,9 +53,10 @@ is a new entry. History files are exempt from the file-size rule DevOps
 applies to code.
 
 ## Picks up work
-A tick. The timekeeper acts only when an external tick mentions it — a
-scheduled room prompt, a webhook wake, or a person relaying a tick during
-rehearsal — because a seat cannot start itself on a timer. On each tick it
+A tick. The timekeeper acts only when an external tick mentions it
+(`@Timekeeper`) — a scheduled room prompt, a webhook wake, or a person
+relaying a tick during rehearsal — because a seat cannot start itself on a
+timer. On each tick it
 re-reads its own lookback file, the last three entries in each owning seat
 lookback file that touch a pending handoff, recent commits, and the shared
 working copy state. It does not judge by room message timestamps alone: a
