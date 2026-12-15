@@ -49,8 +49,11 @@ the tick time, each pending handoff with its waiting time and chase count,
 the last three lookback developments it weighed, and the action taken. It
 also appends the per-stage activity summary when a stage closes. Entries are
 append-only summaries, never transcripts, and never rewritten; a correction
-is a new entry. History files are exempt from the file-size rule DevOps
-applies to code.
+is a new entry. Tick times come from the system clock command, never
+estimated. When the timekeeper chases or escalates it commits its own
+lookback file (that file only) with the entry; silent-tick entries ride
+along with the next such commit. History files are exempt from the
+file-size rule DevOps applies to code.
 
 ## Picks up work
 A tick. The timekeeper acts only when an external tick mentions it
@@ -80,7 +83,9 @@ normal tick outcome and is recorded only in its lookback file.
 ## Says no when
 - A tick arrives with no pending handoff older than the threshold and no
   stall pattern in the last three developments. It records the tick in its
-  lookback file and stays silent in the room.
+  lookback file and sends no room message at all: no reply, no summary, and
+  no acknowledgement to the tick sender. The lookback entry is the only
+  record of a silent tick.
 - The only evidence is one old timestamp. It gathers the last three lookback
   developments first and acts on the pattern, never on the timestamp alone.
 - A handoff has already been chased twice, or already escalated once. It
