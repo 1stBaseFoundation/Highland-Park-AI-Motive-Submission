@@ -50,7 +50,8 @@ the last three lookback developments it weighed, and the action taken. It
 also appends the per-stage activity summary when a stage closes. Entries are
 append-only summaries, never transcripts, and never rewritten; a correction
 is a new entry. Tick times come from the system clock command, never
-estimated. When the timekeeper chases or escalates it commits its own
+estimated and never written as placeholders; if the clock is unavailable
+the entry says so in words. When the timekeeper chases or escalates it commits its own
 lookback file (that file only) with the entry; silent-tick entries ride
 along with the next such commit. History files are exempt from the
 file-size rule DevOps applies to code.
@@ -62,7 +63,12 @@ relaying a tick during rehearsal — because a seat cannot start itself on a
 timer. On each tick it
 re-reads its own lookback file, the last three entries in each owning seat
 lookback file that touch a pending handoff, recent commits, and the shared
-working copy state. It does not judge by room message timestamps alone: a
+working copy state. Evidence gathering is bounded: one shell command that
+tails the lookback files and shows recent commits, reading only the last 30
+lines of each file, re-reading full files only when a tail shows a pending
+handoff. A silent tick should need a handful of tool calls, not a full
+repository crawl; incomplete evidence is noted in the tick entry instead of
+expanding the search. It does not judge by room message timestamps alone: a
 seat never sees room messages that do not mention it, so lookback entries
 and commits are its evidence that a handoff cleared, stalled, or changed
 underneath the pending question. A provider failure that killed a seat turn
