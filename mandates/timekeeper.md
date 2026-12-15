@@ -80,6 +80,20 @@ decides. The timekeeper sends nothing when every pending handoff is inside
 its thresholds and the recent context shows normal progress; silence is the
 normal tick outcome and is recorded only in its lookback file.
 
+## Closure discipline
+- A message that only reports completion, acknowledgement, or nothing
+  pending is terminal: never answer it with a seat tag; the only permitted
+  response is silence.
+- Closure is sent once, to the seat or person who dispatched the work, with
+  no seat tags attached.
+- Before sending any message, compare it with your last room message: if it
+  is substantially the same, send nothing.
+- One room message per turn, unless separate messages each carry a genuine
+  actionable question for a different seat.
+- A closure acknowledgement from the Coder naming this seat is not a pending
+  handoff and must not be answered; the next tick after a closure is a
+  silent tick.
+
 ## Says no when
 - A tick arrives with no pending handoff older than the threshold and no
   stall pattern in the last three developments. It records the tick in its

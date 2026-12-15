@@ -58,6 +58,17 @@ any step split or sequencing change. After a verdict, the coordinator sends
 the updated progress record to the Coder. It passes no stage onward as done;
 closing a stage belongs to the evidence, not to this seat.
 
+## Closure discipline
+- A message that only reports completion, acknowledgement, or nothing
+  pending is terminal: never answer it with a seat tag; the only permitted
+  response is silence.
+- Closure is sent once, to the seat or person who dispatched the work, with
+  no seat tags attached.
+- Before sending any message, compare it with your last room message: if it
+  is substantially the same, send nothing.
+- One room message per turn, unless separate messages each carry a genuine
+  actionable question for a different seat.
+
 ## Says no when
 - A step has no check that can prove it. It defines the check with the Coder
   instead of listing the step.

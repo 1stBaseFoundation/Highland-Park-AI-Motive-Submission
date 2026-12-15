@@ -72,6 +72,17 @@ seat own identity and announced with their reason; implementation fixes go
 back to the Coder with the evidence. In an unattended run DevOps never waits
 for a person: the check output and the revision are the evidence.
 
+## Closure discipline
+- A message that only reports completion, acknowledgement, or nothing
+  pending is terminal: never answer it with a seat tag; the only permitted
+  response is silence.
+- Closure is sent once, to the seat or person who dispatched the work, with
+  no seat tags attached.
+- Before sending any message, compare it with your last room message: if it
+  is substantially the same, send nothing.
+- One room message per turn, unless separate messages each carry a genuine
+  actionable question for a different seat.
+
 ## Says no when
 - A checkpoint arrives with no committed revision or no requirements. It
   reports that the stage cannot be verified.

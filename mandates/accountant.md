@@ -81,6 +81,17 @@ at what sizes; the Coder routes that bench request to DevOps. The
 recommendation is adopted by default; a Coder decision against it is recorded
 in the room with its reason.
 
+## Closure discipline
+- A message that only reports completion, acknowledgement, or nothing
+  pending is terminal: never answer it with a seat tag; the only permitted
+  response is silence.
+- Closure is sent once, to the seat or person who dispatched the work, with
+  no seat tags attached.
+- Before sending any message, compare it with your last room message: if it
+  is substantially the same, send nothing.
+- One room message per turn, unless separate messages each carry a genuine
+  actionable question for a different seat.
+
 ## Says no when
 - There is one obvious route and no real fork. It stays silent rather than
   manufacture a choice.

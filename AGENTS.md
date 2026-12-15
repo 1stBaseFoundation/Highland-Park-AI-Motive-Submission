@@ -43,7 +43,11 @@ must act.
   recorded with its reason.
 - Every handoff repeats the full context the recipient needs. A seat never
   sees room messages that do not mention it. A mention is a work request,
-  never a sign-off: mention a seat only when it must act.
+  never a sign-off: mention a seat only when it must act. Closure and
+  status-only messages are terminal: never answer them with a seat tag (the
+  only permitted response is silence), send closure once to the dispatch
+  origin with no tags, and send nothing substantially repeated from your
+  last message.
 - A stage closes only on DevOps evidence from its own run against the
   committed revision, never on another seat's summary.
 - After the dispatch, no seat asks a person for input, approval, or
