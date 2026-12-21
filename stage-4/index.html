@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Toy Counter</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            padding: 2rem;
+        }
+        [data-testid="counter-value"] {
+            font-size: 2rem;
+            margin: 1rem;
+        }
+        [data-testid="increment-button"] {
+            padding: 0.5rem 1rem;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div data-testid="counter-value">Loading...</div>
+    <button data-testid="increment-button">Increment</button>
+
+    <script>
+        // Initial load: read the value from GET /counter
+        fetch('/counter')
+            .then(resp => resp.json())
+            .then(data => {
+                document.querySelector('[data-testid="counter-value"]').textContent = data.value;
+            });
+
+        // Button click: call POST /counter/increment and display returned value
+        document.querySelector('[data-testid="increment-button"]').addEventListener('click', () => {
+            fetch('/counter/increment', { method: 'POST' })
+                .then(resp => resp.json())
+                .then(data => {
+                    document.querySelector('[data-testid="counter-value"]').textContent = data.value;
+                });
+        });
+    </script>
+</body>
+</html>
