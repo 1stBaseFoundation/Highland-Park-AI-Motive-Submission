@@ -44,11 +44,12 @@ Coder sends Coordinator one closure packet per stage (both literal PASSes at
 one revision); Coordinator confirms CLOSED or returns a revisit. Mentions
 are escalations: a seat writes @Handle only when that seat must act, never
 in passing prose. Status claims are not work. Accountant is a
-Coder-Accountant side-channel. Coordinator owns the activity record: on a
-scheduled tick it runs one bounded check and, if the seat owing the next ring
-message has been quiet a full interval, sends that seat one chase restating
-the pending item (no new work); if still quiet next tick, it records a blocked
-item and stops. Recommendations are followed by default or the deviation is
+Coder-Accountant side-channel. Coder owns the tick: on an
+operator-scheduled routine tick it compares outbound handoffs against
+verdicts received and, if the seat owing the next ring message has been
+quiet a full interval, sends that seat one chase restating the pending
+item (no new work); a verdict already in, a busy seat, or nothing
+pending settles silently with no status text. Recommendations are followed by default or the deviation is
 recorded with its reason; DevOps PASS requires its own isolated run of the
 committed revision, never the Coder's summary, and verdicts are binary with
 no deferred or build-level pass; a stage closes only on a DevOps PASS and a
@@ -155,9 +156,10 @@ also needs host Playwright with Chromium (see `docs/TESTER.md`).
   record and the hourly tick chases.
 - Pending: bench round on the five-seat ring with the rate-limit guard and
   new mandates, toy rehearsal, submitted run. See `docs/PLAN.md` for the live
-  checklist.
+  checklist. Coordinator owns stage closure and records; Coder owns the
+  tick check and one-chase rule; tick message goes to `@Coder` only.
 - Measured usage (OpenCode seats do not appear in harness `usage.json`,
-  which reads Claude Code/Codex logs only — 0 sessions counted there;
+  which reads Claude Code/Codex logs only - 0 sessions counted there;
   totals below are from the local OpenCode session store for the
   `1st-build` bench working copy, 21 Dec): Nemotron Ultra free 260,551
   input / 10,386 output tokens (40 sessions, pre-21-Dec seats); Lightning
@@ -165,3 +167,8 @@ also needs host Playwright with Chromium (see `docs/TESTER.md`).
   (19 sessions); Super VL free 12,476 / 8 recorded (41 sessions incl.
   zero-token probes). All free-tier: $0 spend; the binding constraint was
   the 1,000/day free request ceiling, hit during benching on 21 Dec.
+- Records: each seat appends its own `lookback/<seat>.md`; completed work
+  is cited by git revision hash + room message ID in every verdict/packet.
+- Platform issues (throttling bans, restart-uncleared queues, reseed
+  loops, reasoning-time gate) reported to Daniel Gal (BAND) on LinkedIn,
+  21–22 Dec; escalated to BAND engineering.
